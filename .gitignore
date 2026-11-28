@@ -5,6 +5,8 @@ var/
 HANDOFF*.md
 # Parish reference papers (one is an unapproved draft). Kept on the Mac only until the Rector says otherwise.
 docs/reference/
+# The local instruction file for Claude Code. Kept on the Mac only for now.
+CLAUDE.md
 *.sqlite3
 .env
 
