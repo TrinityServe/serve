@@ -1,0 +1,76 @@
+{
+  "Interest": [
+    ["Outreach", "Outreach", "hunger, housing, and justice work in Oshkosh"],
+    ["Invite Welcome Connect", "Invite Welcome Connect", "helping people find and join Trinity"],
+    ["Hospitality & Fellowship", "Hospitality & Fellowship", "food, coffee hour, gatherings"],
+    ["Worship", "Worship", "Altar Guild, reading, serving, music, the Daily Office"],
+    ["Formation", "Formation", "children, youth, small groups, adult classes"],
+    ["Pastoral Care", "Pastoral Care", "visiting, meals, calls, cards"],
+    ["Stewardship", "Stewardship", "giving campaigns and planned giving"],
+    ["Administration", "Administration", "records, communications, technology"],
+    ["Buildings & Grounds", "Buildings & Grounds", "repairs, the gardens, the lawn"],
+    ["Campus Ministry", "Campus Ministry", "students and young adults at the University of Wisconsin Oshkosh"],
+    ["Not sure yet", "Not sure yet, have someone talk with me", ""]
+  ],
+  "Skill": [
+    ["Compassionate presence and listening", "Listening to people through illness, grief, or crisis", ""],
+    ["Spiritual mentoring and prayer", "Praying with people, mentoring in faith", ""],
+    ["Hospitality and welcome", "Welcoming strangers", ""],
+    ["Event planning and project coordination", "Planning events and projects", ""],
+    ["Cooking and food preparation", "Cooking for a crowd", ""],
+    ["Liturgy and altar care", "Caring for the altar, vessels, and vestments", ""],
+    ["Singing", "Singing", ""],
+    ["Playing an instrument", "Playing an instrument", ""],
+    ["Public reading and speaking", "Reading Scripture aloud or speaking to a group", ""],
+    ["Teaching and curriculum", "Teaching children, youth, or adults", ""],
+    ["Writing and editing", "Writing and editing", ""],
+    ["Office, records, and data entry", "Office work, records, data entry", ""],
+    ["Technology, A/V, photo, and video", "Sound, cameras, livestreaming, websites", ""],
+    ["Graphic design and visual communication", "Designing posters, signs, and layouts", ""],
+    ["Finance, bookkeeping, and fundraising", "Bookkeeping, budgets, fundraising", ""],
+    ["Building trades and maintenance", "Carpentry, electrical, plumbing, painting, repairs", ""],
+    ["Gardening and landscaping", "Gardening and landscaping", ""],
+    ["Advocacy and community organizing", "Organizing and advocating on housing and hunger", ""],
+    ["Working with children, youth, and young adults", "Working with children, youth, or college students", ""],
+    ["Leading groups, recruiting, and training", "Leading groups, recruiting, training others", ""],
+    ["Something else", "Something else", ""]
+  ],
+  "Hope": [
+    ["Live out what I believe", "A way to live out what I believe", ""],
+    ["Learn something new", "A chance to learn something new", ""],
+    ["Time with other people", "Time with other people", ""],
+    ["Experience for work or school", "Experience for work or school", ""],
+    ["Feeling needed and useful", "Feeling needed and useful", ""],
+    ["A steady routine", "A steady routine when life is hard", ""]
+  ],
+  "Serve whom": [
+    ["Children", "Children", ""],
+    ["Teens and college students", "Teens and college students", ""],
+    ["Older adults", "Older adults", ""],
+    ["People who are sick or homebound", "People who are sick or homebound", ""],
+    ["People who are hungry or unhoused", "People who are hungry or unhoused", ""],
+    ["Neighbors new to Oshkosh", "Neighbors new to Oshkosh", ""],
+    ["The land and water", "The land and water around Oshkosh", ""],
+    ["No preference", "No preference", ""]
+  ],
+  "Free when": [
+    ["Sunday morning", "Sunday morning", "9:30 a.m. Solemn High Mass and after"],
+    ["Sunday afternoon", "Sunday afternoon", "4:30 p.m. Acoustic Eucharist"],
+    ["Saturday evening", "Saturday evening", "5:30 p.m. Evening Prayer"],
+    ["Weekdays during the day", "Weekdays during the day", ""],
+    ["Weekday evenings", "Weekday evenings", ""],
+    ["Online, from home", "Online, from home", ""]
+  ],
+  "How often": [
+    ["Weekly", "Weekly", ""],
+    ["Two or three times a month", "Two or three times a month", ""],
+    ["About monthly", "About monthly", ""],
+    ["A few times a year", "A few times a year", ""],
+    ["Once a year or a project", "Once a year or a project", ""]
+  ],
+  "Load": [
+    ["About right", "About right", ""],
+    ["I could do more", "I could do more", ""],
+    ["I need to do less", "I need to do less", ""]
+  ]
+}

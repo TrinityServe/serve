@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#5A6E49">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Serving">
+<title>Serving at Trinity</title>
+</head>
+<body style="margin:0;background:#FAF9F6">
+<div id="app"><p style="font:18px Georgia,serif;text-align:center;padding:80px 20px;color:#6a6e75">Opening Serving at Trinity…</p></div>
+<script>
+// This page holds no parish data. It fetches the screens from Trinity's sheet, and the screens then ask for a sign-in.
+window.HUB_API = "PUT_THE_WEB_APP_URL_HERE"; // ends in /exec
+fetch(window.HUB_API + '?op=app').then(function (r) { return r.json(); }).then(function (b) {
+  if (!b || !b.ok) throw new Error((b && b.error) || 'The screens did not arrive.');
+  var s = document.createElement('style'); s.textContent = b.css; document.head.appendChild(s);
+  (new Function(b.js))();
+}).catch(function (e) {
+  document.getElementById('app').innerHTML = '<p style="font:18px Georgia,serif;text-align:center;padding:80px 20px;color:#9A3629">Serving at Trinity could not be opened. Check your connection and try again, or call the church office at 920-231-2420.</p>';
+  if (window.console) console.error(e);
+});
+</script>
+</body>
+</html>

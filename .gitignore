@@ -1,0 +1,18 @@
+# This repository is public. Nothing with a real person in it may ever be committed.
+# Parish data, private records, and working papers stay out.
+private/
+var/
+HANDOFF*.md
+# Parish reference papers (one is an unapproved draft). Kept on the Mac only until the Rector says otherwise.
+docs/reference/
+*.sqlite3
+.env
+
+# Built or generated files
+out/
+shots/
+node_modules/
+__pycache__/
+
+# macOS
+.DS_Store
